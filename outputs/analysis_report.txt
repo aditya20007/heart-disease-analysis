@@ -1,0 +1,61 @@
+======================================================================
+           HEART DISEASE DATA ANALYSIS REPORT
+======================================================================
+
+DATASET OVERVIEW
+----------------------------------------------------------------------
+Total Patients: 270
+Total Features: 14
+Date Generated: 2026-01-02 16:34:15
+
+TARGET DISTRIBUTION
+----------------------------------------------------------------------
+Patients with Heart Disease: 120 (44.44%)
+Healthy Patients: 150 (55.56%)
+
+KEY STATISTICS
+----------------------------------------------------------------------
+Average Age: 54.4 years (± 9.1)
+Average Resting BP: 131.3 mm Hg
+Average Cholesterol: 249.7 mg/dl
+Average Max Heart Rate: 149.7 bpm
+
+GENDER ANALYSIS
+----------------------------------------------------------------------
+Male Disease Rate: 100/183 (54.6%)
+Female Disease Rate: 20/87 (23.0%)
+
+MODEL PERFORMANCE
+----------------------------------------------------------------------
+Model: Random Forest Classifier
+Accuracy: 83.33%
+ROC AUC Score: 0.865
+Test Set Size: 54 samples
+
+TOP 5 IMPORTANT FEATURES
+----------------------------------------------------------------------
+cp             : 0.1295
+thalach        : 0.1179
+oldpeak        : 0.1107
+ca             : 0.1074
+thal           : 0.1028
+
+CORRELATION WITH HEART DISEASE
+----------------------------------------------------------------------
+thal           : +0.525
+ca             : +0.455
+exang          : +0.419
+oldpeak        : +0.418
+cp             : +0.417
+
+KEY INSIGHTS
+----------------------------------------------------------------------
+1. Age is a significant factor in heart disease prevalence
+2. Males show higher rates of heart disease than females
+3. Chest pain type is a strong indicator of heart disease
+4. Maximum heart rate achieved shows correlation with disease
+5. Cholesterol levels should be monitored regularly
+
+======================================================================
+                    END OF REPORT
+======================================================================
